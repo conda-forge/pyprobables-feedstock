@@ -1,5 +1,5 @@
 {% set name = "pyprobables" %}
-{% set version = "0.7.3" %}
+{% set version = "0.7.4" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/pyprobables-{{ version }}.tar.gz
-  sha256: 80d7ccbaf4ae0bd982467358e70f65d1bab0a31fbf0b54d0e54d23f57440e895
+  sha256: 68b3e2ced3ed3d3ff6cb7f97c35d4317ca30c21658d8cdefe159723e73128da8
 
 build:
   noarch: python
